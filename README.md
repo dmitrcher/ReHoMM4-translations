@@ -15,6 +15,8 @@ release**. Commits change nothing for them. At every start the apps read the lat
 
 The Ukrainian translation was taken from [HoMM4Deadware](https://github.com/LeoDeadware/HoMM4Deadware).
 
+[Русская локализация на Android](RUSSIAN.md) подключается отдельно из существующего перевода «Буки».
+
 Want to add your language? [TRANSLATING.md](TRANSLATING.md) walks through the whole path, from
 creating the files to the release.
 
